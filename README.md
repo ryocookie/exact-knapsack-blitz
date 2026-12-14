@@ -1,8 +1,8 @@
 # Exact Knapsack Blitz
 
-[![Competition](https://make.fun/badge/u-bryanphan-exact-0-1-knapsack-fast-64-instance-solver-23ac13f5.svg)](https://make.fun/bounty/u-bryanphan-exact-0-1-knapsack-fast-64-instance-solver-23ac13f5?utm_source=github&utm_medium=readme)
-[![Rank](https://make.fun/badge/ryocookie/exact-knapsack-blitz/rank.svg)](https://make.fun/bounty/u-bryanphan-exact-0-1-knapsack-fast-64-instance-solver-23ac13f5?utm_source=github&utm_medium=readme)
-[![Reward](https://make.fun/badge/ryocookie/exact-knapsack-blitz/reward.svg)](https://make.fun/bounty/u-bryanphan-exact-0-1-knapsack-fast-64-instance-solver-23ac13f5?utm_source=github&utm_medium=readme)
+[![make.fun · u-bryanphan-exact-0-1-knapsack-fast-64-instance-solver-23ac13f5](https://make.fun/badge/u-bryanphan-exact-0-1-knapsack-fast-64-instance-solver-23ac13f5.svg)](https://make.fun/bounty/u-bryanphan-exact-0-1-knapsack-fast-64-instance-solver-23ac13f5?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-exact-0-1-knapsack-fast-64-instance-solver-23ac13f5)
+[![rank](https://make.fun/badge/u-bryanphan-exact-0-1-knapsack-fast-64-instance-solver-23ac13f5/ryocookie/exact-knapsack-blitz/rank.svg)](https://make.fun/bounty/u-bryanphan-exact-0-1-knapsack-fast-64-instance-solver-23ac13f5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-exact-0-1-knapsack-fast-64-instance-solver-23ac13f5)
+[![reward](https://make.fun/badge/u-bryanphan-exact-0-1-knapsack-fast-64-instance-solver-23ac13f5/ryocookie/exact-knapsack-blitz/reward.svg)](https://make.fun/bounty/u-bryanphan-exact-0-1-knapsack-fast-64-instance-solver-23ac13f5?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-exact-0-1-knapsack-fast-64-instance-solver-23ac13f5)
 
 Exact 0/1 knapsack solver for batches of up to 64 instances with at most
 36 items each (weights, values and capacity up to 10^12), in pure
